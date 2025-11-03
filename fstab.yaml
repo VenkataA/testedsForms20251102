@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p154405-e1740310.adobeaemcloud.com/bin/franklin.delivery/venkataa/testedsForms20251102/main"
+    type: "markup"
+    suffix: ".html"
