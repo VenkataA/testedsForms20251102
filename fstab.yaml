@@ -1,5 +1,9 @@
 mountpoints:
   /:
+<<<<<<< HEAD
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
+=======
+    url: "https://author-p154405-e1740310.adobeaemcloud.com/bin/franklin.delivery/venkataa/testedsForms20251102/main"
+>>>>>>> 9a55c4f (Add mountpoints configuration to fstab.yaml)
     type: "markup"
     suffix: ".html"
